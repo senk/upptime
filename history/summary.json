@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.fh-muenster.de.ico",
     "slug": "fh-muenster",
     "status": "up",
-    "uptime": "97.86%",
+    "uptime": "97.87%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -76,12 +76,12 @@
     "url": "https://ilias.fh-muenster.de",
     "icon": "https://icons.duckduckgo.com/ip3/ilias.fh-muenster.de.ico",
     "slug": "ilias",
-    "status": "up",
+    "status": "down",
     "uptime": "74.01%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "30.27%",
+    "uptimeYear": "30.32%",
     "time": 3368,
     "timeDay": 3167,
     "timeWeek": 3970,
@@ -343,7 +343,8 @@
       "2026-09-16": 570,
       "2026-09-15": 533,
       "2026-10-22": 776,
-      "2026-10-21": 686
+      "2026-10-21": 686,
+      "2026-12-18": 0
     }
   }
 ]
