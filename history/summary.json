@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "91.79%",
-    "time": 1254,
-    "timeDay": 1641,
-    "timeWeek": 1858,
-    "timeMonth": 1888,
-    "timeYear": 1407,
+    "time": 1255,
+    "timeDay": 1661,
+    "timeWeek": 1819,
+    "timeMonth": 1879,
+    "timeYear": 1409,
     "dailyMinutesDown": {
       "2026-01-19": 80,
       "2026-02-13": 63,
@@ -77,15 +77,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/ilias.fh-muenster.de.ico",
     "slug": "ilias",
     "status": "down",
-    "uptime": "74.01%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptime": "73.98%",
+    "uptimeDay": "16.77%",
+    "uptimeWeek": "88.11%",
+    "uptimeMonth": "97.26%",
     "uptimeYear": "30.32%",
     "time": 3368,
-    "timeDay": 3167,
-    "timeWeek": 3970,
-    "timeMonth": 3502,
+    "timeDay": 0,
+    "timeWeek": 3996,
+    "timeMonth": 3490,
     "timeYear": 3368,
     "dailyMinutesDown": {
       "2026-02-23": 1380,
@@ -154,7 +154,6 @@
       "2025-12-22": 1440,
       "2025-12-21": 1440,
       "2025-12-20": 1440,
-      "2025-12-19": 1440,
       "2026-08-27": 1360,
       "2026-08-26": 1440,
       "2026-08-25": 1440,
@@ -344,7 +343,8 @@
       "2026-09-15": 533,
       "2026-10-22": 776,
       "2026-10-21": 686,
-      "2026-12-18": 0
+      "2026-12-19": 263,
+      "2026-12-18": 935
     }
   }
 ]
